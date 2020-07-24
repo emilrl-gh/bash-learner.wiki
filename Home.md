@@ -5,6 +5,10 @@ To run the program:
 ```
 bash-learner
 ```
+To update:
+```
+make update
+```
 To uninstall:
 ```
 make uninstall
